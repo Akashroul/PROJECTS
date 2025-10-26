@@ -1,0 +1,53 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif; 
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    min-width: 100vw;
+    background: linear-gradient(to right bottom, #ffa585, #45c5d8);
+    color: #fff;
+}
+
+.container{
+       border: 0.5px solid #fff;
+       border-radius: 10px;
+       padding: 28px 32px;
+       display: flex;
+       flex-direction: column;
+       background: transparent;
+       box-shadow: 8px 8px 6px rgba(205, 30, 30, 0.1);
+}
+
+.container h1{
+    font-size: 1.4rem ;
+    margin-block: 8px;
+}
+
+.passBox{
+    background-color: #fff;
+    border: none;
+    outline: none;
+    padding: 10px;
+    width: 277px;
+    border-radius: 3px;
+    font-size: 18px;
+    margin-block: 8px;
+}
+
+.row{
+    display: flex;
+    margin-block: 8px;
+    /* justify-content: space-between; */
+
+}
+
+.row p{
+    flex-basis: 100%;
+}
